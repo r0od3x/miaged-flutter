@@ -1,0 +1,18 @@
+rules_version = '2';
+
+// TP2 MIAGE/EMSI - regles volontairement ouvertes.
+//
+// Le sujet demande de verifier le couple login / password directement dans la
+// collection `users` (et non via Firebase Auth) : l'application n'est donc
+// jamais authentifiee aupres de Firebase, et des regles restrictives
+// basees sur `request.auth` bloqueraient toute l'application.
+//
+// A NE PAS REPRODUIRE EN PRODUCTION : n'importe qui disposant de la cle web
+// peut lire et ecrire ces collections.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

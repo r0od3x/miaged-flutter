@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090580607402",
+    "project_id": "miaged-tp2-emsi",
+    "storage_bucket": "miaged-tp2-emsi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090580607402:android:e07297970af5c739763bd3",
+        "android_client_info": {
+          "package_name": "com.emsi.miage.miaged"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE3c6Ua1sxusvqCUvdh95LxiCXr7hFxw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

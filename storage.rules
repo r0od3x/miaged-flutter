@@ -1,0 +1,11 @@
+rules_version = '2';
+
+// Voir firestore.rules : l'application n'utilise pas Firebase Auth, les
+// regles sont donc ouvertes pour les besoins du TP uniquement.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if true;
+    }
+  }
+}
